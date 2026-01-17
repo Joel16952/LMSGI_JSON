@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<botiga nom="Pc Componentes" pais="Espanya">
+    <productes>
+        <producte codi="0001">
+            <nom>Pc Gaming</nom>
+            <descripcio>PcCom Ready AMD Ryzen 7 5800X / 32GB / 1TB SSD / RTX 5060</descripcio>
+            <preu>1199€</preu>
+            <categoria>Informàtica</categoria>
+            <disponibilitat estat="estoc">Disponible</disponibilitat>
+            <imatge>https://thumb.pccomponentes.com/w-530-530/articles/1088/10880192/166-pccom-ready-amd-ryzen-7-5800x-32gb-1tb-ssd-rtx-5060.jpg</imatge>
+        </producte>
+
+        <producte codi="0002">
+            <nom>Teclat</nom>
+            <descripcio>Krom Kasic Teclado Mecánico Gaming RGB Switch Red</descripcio>
+            <preu>29,90€</preu>
+            <categoria>Periferics</categoria>
+            <disponibilitat estat="esgotat">Esgotat</disponibilitat>
+            <imatge>https://thumb.pccomponentes.com/w-530-530/articles/57/579454/1216-krom-kasic-teclado-mecanico-gaming-rgb-switch-red.jpg</imatge>
+        </producte>
+    </productes>
+</botiga>

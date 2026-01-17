@@ -1,0 +1,96 @@
+{
+  "pokemons": [
+    {
+      "id": 1,
+      "nom": "Charmander",
+      "tipus": ["Foc"],
+      "pes": {
+        "valor": 8.5,
+        "unitat": "kg"
+      },
+      "altura": {
+        "valor": 0.6,
+        "unitat": "metres"
+      },
+      "estadistiques": {
+        "velocitat": 3,
+        "fortalesa": 5,
+        "precisio": 4,
+        "resistencia": 3
+      },
+      "moviments": [
+        {
+          "nom": "Placaje",
+          "descripcio": "Envestida física normal.",
+          "potencia": 40,
+          "contacte": true
+        },
+        {
+          "nom": "Gruñido",
+          "descripcio": "Redueix l'atac de l'oponent.",
+          "potencia": null,
+          "contacte": false
+        },
+        {
+          "nom": "Ascuas",
+          "descripcio": "Atac de foc que pot cremar.",
+          "potencia": 40,
+          "contacte": false
+        }
+      ],
+      "imatge": "https://images2.wikidexcdn.net/mwuploads/wikidex/thumb/5/56/latest/20200307023245/Charmander.png/300px-Charmander.png",
+      "evolucions": [
+        {
+          "pokemon_id": 2,
+          "nivell_necessari": 16
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nom": "Charmeleon",
+      "tipus": ["Foc"],
+      "pes": {
+        "valor": 19.0,
+        "unitat": "kg"
+      },
+      "altura": {
+        "valor": 1.1,
+        "unitat": "metres"
+      },
+      "estadistiques": {
+        "velocitat": 3,
+        "fortalesa": 4,
+        "precisio": 4,
+        "resistencia": 2
+      },
+      "moviments": [
+        {
+          "nom": "Ascuas",
+    "descripcio": "Petites flames que poden cremar.",
+    "potencia": 40,
+    "contacte": false
+  },
+  {
+    "nom": "Pantalla de humo",
+    "descripcio": "Llança fum per reduir la precisió.",
+    "potencia": null,
+    "contacte": false
+  },
+  {
+    "nom": "Dragoaliento",
+    "descripcio": "Bufada de drac que pot paralitzar.",
+    "potencia": 60,
+    "contacte": false
+  }
+      ],
+      "imatge": "https://images2.wikidexcdn.net/mwuploads/wikidex/thumb/f/fb/latest/20200411222755/Charmeleon.png/300px-Charmeleon.png",
+      "evolucions": [
+        {
+          "pokemon_id": 3,
+          "nivell_necessari": 36
+        }
+      ]
+    }
+  ]
+}
